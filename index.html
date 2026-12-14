@@ -66,6 +66,88 @@ github.com/michaelmichael
 
         <h2>Selected work</h2>
 
+        <article id="commerce-erp">
+          <h3>From storefront to shipping: Solidus, Odoo, and UPS</h3>
+
+          <p>
+            We used to type online orders into Odoo by hand. The extra typing was
+            annoying, but stale shipping addresses were a bigger problem: the
+            address on file wasn't always the one the customer had just entered.
+            I built an integration so we could import an order in one click.
+          </p>
+
+          <svg viewBox="0 0 300 190" width="300" height="190"
+            style="display: block; max-width: 100%; height: auto;"
+            role="img" aria-labelledby="tcw-flow-title tcw-flow-desc">
+            <title id="tcw-flow-title">TCW order flow</title>
+            <desc id="tcw-flow-desc">
+              Orders flow from Solidus to Odoo. Odoo exchanges shipping and
+              tracking information with UPS. Fulfillment updates flow back
+              to Solidus.
+            </desc>
+
+            <defs>
+              <marker id="tcw-arrow" viewBox="0 0 8 8" refX="7" refY="4"
+                markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M0 0 L8 4 L0 8 Z" fill="currentColor"/>
+              </marker>
+            </defs>
+
+            <g fill="none" stroke="currentColor">
+              <rect x="18" y="6" width="98" height="36" rx="5"/>
+              <rect x="18" y="77" width="98" height="36" rx="5"/>
+              <rect x="18" y="148" width="98" height="36" rx="5"/>
+              <path d="M67 47 V72" marker-end="url(#tcw-arrow)"/>
+              <path d="M67 118 V143" marker-start="url(#tcw-arrow)"
+                marker-end="url(#tcw-arrow)"/>
+              <path d="M121 95 H184 V24 H121" marker-end="url(#tcw-arrow)"/>
+            </g>
+
+            <g fill="currentColor" font-size="15">
+              <g text-anchor="middle">
+                <text x="67" y="29">Solidus</text>
+                <text x="67" y="100">Odoo</text>
+                <text x="67" y="171">UPS</text>
+              </g>
+              <text x="85" y="64">Order import</text>
+              <text x="85" y="135">Labels and tracking</text>
+              <text x="196" y="55">Fulfillment</text>
+              <text x="196" y="74">updates</text>
+            </g>
+          </svg>
+
+          <p>
+            In 2016, I moved TCW from Sage BusinessWorks to OpenERP, now Odoo.
+            I configured it, wrote tools to convert the old data, and tested
+            the migration before planning the cutover. Odoo still runs our
+            sales, purchasing, inventory, manufacturing, accounting, and
+            fulfillment.
+          </p>
+
+          <p>
+            I built the first version of our storefront in Rails so people could
+            configure and buy specialized equipment online. Kind of like Apple's
+            computer configurator, but for wine pumps. I built some later
+            revisions myself and worked with other developers on others.
+          </p>
+
+          <p>
+            <a href="https://www.tcwequipment.com/">See the storefront &rarr;</a>
+          </p>
+        </article>
+
+        <article id="solidus-mcp">
+          <h3>Solidus MCP</h3>
+
+          <p>
+            I also built <a href="https://github.com/michaelmichael/solidus_mcp">Solidus MCP</a>,
+            an open-source Ruby gem that gives an AI assistant permissioned
+            access to Solidus. I use it with TCW's live catalog. The gem has
+            per-connection permissions, automated tests, and CI. The order
+            integration above doesn't depend on it.
+          </p>
+        </article>
+
         <article>
           <h3>Automated chemical dosing</h3>
 
@@ -83,12 +165,11 @@ github.com/michaelmichael
           </p>
 
           <p>
-            The project grew to include timed and volumetric
-            dosing, wireless operation, and a touchscreen
-            interface. I worked with a PLC programmer on the
-            original controls, then learned the programming
-            environment myself to troubleshoot and extend
-            the system.
+            The project grew to include timed and volumetric dosing, wireless
+            operation, and a touchscreen interface. I worked with a PLC
+            programmer on the original controls, then learned the programming
+            environment myself to troubleshoot and extend the system and
+            deliver a 2.0 version based on customer feedback.
           </p>
         </article>
 
@@ -120,31 +201,6 @@ github.com/michaelmichael
           </p>
         </article>
 
-        <article>
-          <h3>E-commerce and business systems</h3>
-
-          <p>
-            I wanted customers to be able to configure and buy specialized equipment online exactly the way they needed it. Kind of like Apple’s computer configurator, but for wine pumps. I started with Spree, and later Solidus, using open-source software as a foundation for the parts I needed to build.
-          </p>
-
-          <p>
-            Over the years, I’ve developed the storefront in Ruby on Rails, Vue, SvelteKit, and more recently Hotwire, both independently and alongside other developers. The work has involved figuring out how to represent equipment options, make the ordering process understandable, and keep the underlying code tested and straightforward to extend.
-          </p>
-
-          <p>
-            I also built integrations between the storefront, Odoo, and shipping services. These replaced manual order entry and connected online purchases to order processing and fulfillment, with shipment tracking flowing back to the storefront.
-          </p>
-
-          <p>
-          Working on software that we use to run the business means I also get to see where it falls short—and keep improving it.
-          </p>
-
-          <p>
-            <a href="https://www.tcwequipment.com/">
-              See the storefront &rarr;
-            </a>
-          </p>
-        </article>
       </section>
 
       <section id="background">
@@ -152,9 +208,8 @@ github.com/michaelmichael
         <h2>Background</h2>
 
         <p>
-          Since 2014, I've managed TCW Equipment,
-          a small company supplying equipment to wineries,
-          breweries, and distilleries.
+          I joined TCW Equipment in 2013. We're a small company that supplies
+          equipment to wineries, breweries, and distilleries.
         </p>
 
         <p>
@@ -215,3 +270,4 @@ github.com/michaelmichael
 
   </body>
 </html>
+
